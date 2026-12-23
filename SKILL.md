@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: kirby-fitzpatrick-locomotive-syntax
 description: "Front-load sentence subjects and verbs to eliminate pre-modifier bloat. Use this when working on fitzpatrick locomotive syntax."
 category: "Writing & Communication"
